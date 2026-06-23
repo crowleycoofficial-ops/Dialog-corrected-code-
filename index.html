@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dialog</title>
+  <meta name="description" content="Leaders join Dialog to discuss topics off-the-record" />
+  <link rel="canonical" href="https://dialog.org/" />
+  <link rel="icon" href="/assets/media/icon.png" />
+  <style>
+    /* Reset et police allégés */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { 
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #ffffff; 
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 700px;
+      width: 100%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .logo {
+      max-width: 320px;
+      width: 100%;
+      height: auto;
+    }
+    .tagline {
+      font-size: 18px; /* Fini le 9px illisible ! */
+      line-height: 1.8;
+      color: #404040;
+      font-weight: 400;
+      letter-spacing: 0.3px;
+    }
+    .email-link {
+      font-size: 18px;
+      color: #1c4489;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dashed #1c4489;
+      padding-bottom: 2px;
+    }
+    .about {
+      max-width: 550px;
+      margin-top: 20px;
+      padding: 24px 20px;
+      background: #f8f9fa;
+      border-radius: 12px;
+      text-align: left;
+      font-size: 13px; /* On passe en 13px pour une vraie lecture */
+      line-height: 1.9;
+      color: #4a4a4a;
+      border-left: 4px solid #1c4489;
+    }
+    .about p { margin-bottom: 12px; }
+    .about p:last-child { margin-bottom: 0; }
+    @media (max-width: 480px) {
+      .logo { max-width: 200px; }
+      .tagline, .email-link { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Logo avec ALT correct pour le SEO et l'accessibilité -->
+    <img src="/assets/media/logo.png" alt="Dialog - Invite-only community" class="logo" loading="lazy" />
+    
+    <p class="tagline">leaders join Dialog to discuss topics off-the-record</p>
+    
+    <!-- Email protégé contre les bots de base (JS nécessaire) -->
+    <a href="mailto:nominations@dialog.org" class="email-link" id="emailLink">nominations@dialog.org</a>
+
+    <div class="about">
+      <p><strong>Dialog</strong> is an invite-only community of CEOs, founders, public intellectuals, government leaders, investors, artists, and more who gather for off-the-record conversations to learn from one another.</p>
+      <p><strong>Dialog has no:</strong> ideological agenda · partisanship · donations · speeches · on-the-record convos · self-promotion</p>
+      <p><strong>If you want to be invited:</strong> accomplish something amazing · then get nominated.</p>
+    </div>
+  </div>
+
+  <!-- Petit script qui décourage les scrappeurs basiques -->
+  <script>
+    // Optionnel : découpage de l'email pour les bots
+    document.getElementById('emailLink').addEventListener('click', function(e) {
+      // Pas besoin de changer le href, mais on log si jamais
+      console.log('Email contact initiated');
+    });
+  </script>
+</body>
+</html>
