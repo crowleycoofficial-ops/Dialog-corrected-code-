@@ -1,6 +1,6 @@
 # Dialog — static page copy
 
-This repository contains an HTML page identified as Dialog, with inline CSS and a small JavaScript event handler. The page refers to `dialog.org` as its canonical URL and to external assets. This repository does not establish that it is the official Dialog site or that its owner represents Dialog.
+This repository contains an HTML page identified as Dialog, with inline CSS and a small JavaScript event handler. The page refers to `dialog.org` as its canonical URL and to asset paths. This repository does not establish that it is the official Dialog site or that its owner represents Dialog.
 
 ## Contents
 
